@@ -13,7 +13,7 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.0)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     base64 (0.3.0)
@@ -70,7 +70,7 @@ GEM
     psych (5.4.0-java)
       date
       jar-dependencies (>= 0.1.7)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     racc (1.8.1-java)
     rack (2.2.23)
@@ -177,7 +177,6 @@ PLATFORMS
   universal-java-18
   universal-java-21
   x64-mingw-ucrt
-  x64-mingw32
   x86_64-darwin-22
   x86_64-linux
 
